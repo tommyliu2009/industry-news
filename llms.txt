@@ -9,6 +9,18 @@
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-11-28 OpenAI反告蘋果　控竊商業機密：https://www.cna.com.tw/news/afe/202611280014.aspx
+- 2026-11-28 Anthropic denies that Claude is ‘trained to sabotage work’：https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
+- 2026-11-28 Sakana AI’s CEO says its homegrown models are about more than Japan’s national security：https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
+- 2026-11-28 Samsung is testing a feature that changes the angle of photos you’ve already taken：https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera
+- 2026-11-28 憂美管制晶片出口波及產業荷總理計畫G20會川普：https://www.cna.com.tw/news/aopl/202611280055.aspx
+- 2026-11-27 早安世界》301台灣稅率估15%級別最低 政院續爭取豁免及232零關稅配額：https://www.cna.com.tw/news/ahel/202611275001.aspx
+- 2026-11-27 台積電德國廠估2027年底投產德勒斯登台灣社群擴大：https://www.cna.com.tw/news/afe/202611270023.aspx
+- 2026-11-27 AI紅利台灣人均GDP加速超車主計總處估明年將破5萬美元：https://www.cna.com.tw/news/afe/202611270206.aspx
+- 2026-11-27 東協財經／2026年11月27日東協快訊：https://www.cna.com.tw/news/afe/202611273001.aspx
+- 2026-11-27 東協財經／聯電擴建新加坡廠亞翔集團搶下逾367億元訂單：https://www.cna.com.tw/news/afe/202611270192.aspx
+- 2026-11-27 10月景氣燈號連11紅史上最長廠商看好比例高於看壞：https://www.cna.com.tw/news/afe/202611270201.aspx
+- 2026-11-27 把診所當企業管理！瑞佩資訊 MEDITRUSS 助院長從「靠人記」走向「靠制度」：https://howlife.cna.com.tw/local/20261127s001.aspx
 - 2026-11-27 南非鑽石業陷低潮 中小型礦商停產、清算或轉農業：https://www.cna.com.tw/news/aopl/202611270275.aspx
 - 2026-11-27 泰國前財長批泰美關稅談判不透明籲政府說明檢討對策：https://www.cna.com.tw/news/aopl/202611270138.aspx
 - 2026-11-27 中鋼自結前10月稅前淨利49.13億元　較去年同期轉盈：https://www.cna.com.tw/news/afe/202611270245.aspx
@@ -22,18 +34,6 @@
 - 2026-11-27 烏山頭水庫光電案　台汽電：星曄綠能投標程序合法：https://www.cna.com.tw/news/afe/202611270222.aspx
 - 2026-11-27 美國擬徵18%關稅安華籲考量美企在馬來西亞投資：https://www.cna.com.tw/news/aopl/202611270179.aspx
 - 2026-11-27 涉向未成年人傳性暗示訊息　蘋果下架AI聊天機器人Talkie：https://www.cna.com.tw/news/ait/202611270043.aspx
-- 2026-11-27 愛沙尼亞示警資安風險　籲停用DeepSeek等3款AI工具：https://www.cna.com.tw/news/aopl/202611270015.aspx
-- 2026-11-27 AI深偽威脅媒體公信力與生計芬蘭尋解方：https://www.cna.com.tw/news/aopl/202611270286.aspx
-- 2026-11-27 德國軟體大廠思愛普傳為AI轉型擬裁員至少1萬人：https://www.cna.com.tw/news/aopl/202611270199.aspx
-- 2026-11-27 智邦現增每股訂價1217元看好AI投資加速分散5國生產：https://www.cna.com.tw/news/afe/202611270212.aspx
-- 2026-11-27 日本提國防AI願景判斷與責任由人類承擔：https://www.cna.com.tw/news/aopl/202611270107.aspx
-- 2026-11-27 AI仍供不應求主計總處估明年出口破1兆美元創新高：https://www.cna.com.tw/news/afe/202611270198.aspx
-- 2026-11-27 美收緊先進AI晶片出口管制東南亞AI基礎建設面臨考驗：https://www.cna.com.tw/news/aopl/202611270088.aspx
-- 2026-11-27 國泰金看好台灣持續受惠AI 預期台美年底前有升息機會：https://www.cna.com.tw/news/afe/202611270220.aspx
-- 2026-11-27 郭智輝談企業管理AI助攻決策更須培養解決問題能力：https://www.cna.com.tw/news/ahel/202611275005.aspx
-- 2026-11-27 鴻海研究院FoxBrain 台灣主權AI評測居全球第2：https://www.cna.com.tw/news/afe/202611270133.aspx
-- 2026-11-27 資安署：AI迅速發展資安產業可望成另一座護國神山：https://www.cna.com.tw/news/afe/202611270216.aspx
-- 2026-11-27 加拿大將派團訪台無人機產業陳明祺盼建非紅供應鏈：https://www.cna.com.tw/news/aipl/202611270147.aspx
 
 ## 相關網站
 - 標案王：https://www.bidking.tw/
