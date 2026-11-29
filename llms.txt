@@ -9,31 +9,31 @@
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-11-29 馬斯克：Google有興趣向SpaceX租用更多算力：https://www.cna.com.tw/news/aopl/202611290182.aspx
+- 2026-11-29 Rocket, an Indian rival to Lovable and Replit, is shutting down：https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
+- 2026-11-29 金融三業前10月獲利衝1.3兆　全年有望創新高：https://www.cna.com.tw/news/afe/202611290107.aspx
+- 2026-11-29 台加造船工藝結合海洋科技　從遊艇買賣邁向產業結盟：https://www.cna.com.tw/news/afe/202611290106.aspx
+- 2026-11-29 AI使陳情信愈寫愈長德國官員憂行政機關超載：https://www.cna.com.tw/news/aopl/202611290176.aspx
+- 2026-11-29 九合一選舉落幕　工商協進會：盼中央地方攜手拚經濟：https://www.cna.com.tw/news/afe/202611290087.aspx
+- 2026-11-29 銀行搶進VASP市場　看好保管、交換、移轉3大商機：https://www.cna.com.tw/news/afe/202611290039.aspx
+- 2026-11-29 台灣搶美無人機關稅利多　業者：拚進核心供應鏈：https://www.cna.com.tw/news/afe/202611290032.aspx
+- 2026-11-29 路透：三星已向董事會展示人形機器人　擬1月CES發表：https://www.cna.com.tw/news/ait/202611290153.aspx
+- 2026-11-29 新手機愈來愈貴中國年淘汰4億支多賣到新興市場：https://www.cna.com.tw/news/acn/202611290180.aspx
+- 2026-11-28 廢除非核家園公投通過政院：尊重並審慎因應核電議題：https://www.cna.com.tw/news/aipl/202611280187.aspx
 - 2026-11-28 OpenAI反告蘋果　控竊商業機密：https://www.cna.com.tw/news/afe/202611280014.aspx
 - 2026-11-28 Anthropic denies that Claude is ‘trained to sabotage work’：https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
 - 2026-11-28 Sakana AI’s CEO says its homegrown models are about more than Japan’s national security：https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
 - 2026-11-28 Samsung is testing a feature that changes the angle of photos you’ve already taken：https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera
 - 2026-11-28 憂美管制晶片出口波及產業荷總理計畫G20會川普：https://www.cna.com.tw/news/aopl/202611280055.aspx
+- 2026-11-27 景碩砸逾600億擴產高階ABF載板投資台灣再添3家企業：https://www.cna.com.tw/news/afe/202611270204.aspx
+- 2026-11-27 友達華亞廠197億元售予矽品處分利益估104億元：https://www.cna.com.tw/news/afe/202611270157.aspx
+- 2026-11-27 新纖：301台灣稅率仍具優勢估第4季營運維持高檔：https://www.cna.com.tw/news/afe/202611270142.aspx
+- 2026-11-27 台新新光金前3季獲利達642億元 股利發放考量3因素：https://www.cna.com.tw/news/afe/202611270209.aspx
+- 2026-11-27 臺灣人口對策新戰略—家庭支持篇：https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/be12aa24-b1b9-40dc-8432-1f549a23bf02
 - 2026-11-27 早安世界》301台灣稅率估15%級別最低 政院續爭取豁免及232零關稅配額：https://www.cna.com.tw/news/ahel/202611275001.aspx
 - 2026-11-27 台積電德國廠估2027年底投產德勒斯登台灣社群擴大：https://www.cna.com.tw/news/afe/202611270023.aspx
 - 2026-11-27 AI紅利台灣人均GDP加速超車主計總處估明年將破5萬美元：https://www.cna.com.tw/news/afe/202611270206.aspx
 - 2026-11-27 東協財經／2026年11月27日東協快訊：https://www.cna.com.tw/news/afe/202611273001.aspx
-- 2026-11-27 東協財經／聯電擴建新加坡廠亞翔集團搶下逾367億元訂單：https://www.cna.com.tw/news/afe/202611270192.aspx
-- 2026-11-27 10月景氣燈號連11紅史上最長廠商看好比例高於看壞：https://www.cna.com.tw/news/afe/202611270201.aspx
-- 2026-11-27 把診所當企業管理！瑞佩資訊 MEDITRUSS 助院長從「靠人記」走向「靠制度」：https://howlife.cna.com.tw/local/20261127s001.aspx
-- 2026-11-27 南非鑽石業陷低潮 中小型礦商停產、清算或轉農業：https://www.cna.com.tw/news/aopl/202611270275.aspx
-- 2026-11-27 泰國前財長批泰美關稅談判不透明籲政府說明檢討對策：https://www.cna.com.tw/news/aopl/202611270138.aspx
-- 2026-11-27 中鋼自結前10月稅前淨利49.13億元　較去年同期轉盈：https://www.cna.com.tw/news/afe/202611270245.aspx
-- 2026-11-27 半導體晶片成為新石油全球出口總值首度超越油氣：https://www.cna.com.tw/news/afe/202611270132.aspx
-- 2026-11-27 星宇航空決議辦理現增發行3億股　用於償還銀行借款：https://www.cna.com.tw/news/afe/202611270243.aspx
-- 2026-11-27 崇越將晶圓廠污泥再製為煉鋼原料首獲循環經濟領袖獎：https://www.cna.com.tw/news/newsworld/20261127n005.aspx
-- 2026-11-27 路透：川普新關稅施壓各國劍指北京　圖重塑全球貿易秩序：https://www.cna.com.tw/news/aopl/202611270242.aspx
-- 2026-11-27 金管會強化金融資安韌性推3大措施　擬將供應商納聯防機制：https://www.cna.com.tw/news/afe/202611270238.aspx
-- 2026-11-27 Android’s DIY widgets are a bit of vibe-coding fun：https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini
-- 2026-11-27 主計總處：明年經濟成長估6.51%　AI發展腳步不會停：https://www.cna.com.tw/news/afe/202611270234.aspx
-- 2026-11-27 烏山頭水庫光電案　台汽電：星曄綠能投標程序合法：https://www.cna.com.tw/news/afe/202611270222.aspx
-- 2026-11-27 美國擬徵18%關稅安華籲考量美企在馬來西亞投資：https://www.cna.com.tw/news/aopl/202611270179.aspx
-- 2026-11-27 涉向未成年人傳性暗示訊息　蘋果下架AI聊天機器人Talkie：https://www.cna.com.tw/news/ait/202611270043.aspx
 
 ## 相關網站
 - 標案王：https://www.bidking.tw/
