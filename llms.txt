@@ -9,31 +9,31 @@
 - 維護：仁禾管理顧問
 
 ## 最新內容
-- 2026-11-29 馬斯克：Google有興趣向SpaceX租用更多算力：https://www.cna.com.tw/news/aopl/202611290182.aspx
-- 2026-11-29 Rocket, an Indian rival to Lovable and Replit, is shutting down：https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
-- 2026-11-29 金融三業前10月獲利衝1.3兆　全年有望創新高：https://www.cna.com.tw/news/afe/202611290107.aspx
-- 2026-11-29 台加造船工藝結合海洋科技　從遊艇買賣邁向產業結盟：https://www.cna.com.tw/news/afe/202611290106.aspx
-- 2026-11-29 AI使陳情信愈寫愈長德國官員憂行政機關超載：https://www.cna.com.tw/news/aopl/202611290176.aspx
-- 2026-11-29 九合一選舉落幕　工商協進會：盼中央地方攜手拚經濟：https://www.cna.com.tw/news/afe/202611290087.aspx
-- 2026-11-29 銀行搶進VASP市場　看好保管、交換、移轉3大商機：https://www.cna.com.tw/news/afe/202611290039.aspx
-- 2026-11-29 台灣搶美無人機關稅利多　業者：拚進核心供應鏈：https://www.cna.com.tw/news/afe/202611290032.aspx
-- 2026-11-29 路透：三星已向董事會展示人形機器人　擬1月CES發表：https://www.cna.com.tw/news/ait/202611290153.aspx
-- 2026-11-29 新手機愈來愈貴中國年淘汰4億支多賣到新興市場：https://www.cna.com.tw/news/acn/202611290180.aspx
-- 2026-11-28 廢除非核家園公投通過政院：尊重並審慎因應核電議題：https://www.cna.com.tw/news/aipl/202611280187.aspx
-- 2026-11-28 OpenAI反告蘋果　控竊商業機密：https://www.cna.com.tw/news/afe/202611280014.aspx
-- 2026-11-28 Anthropic denies that Claude is ‘trained to sabotage work’：https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
-- 2026-11-28 Sakana AI’s CEO says its homegrown models are about more than Japan’s national security：https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
-- 2026-11-28 Samsung is testing a feature that changes the angle of photos you’ve already taken：https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera
-- 2026-11-28 憂美管制晶片出口波及產業荷總理計畫G20會川普：https://www.cna.com.tw/news/aopl/202611280055.aspx
-- 2026-11-27 景碩砸逾600億擴產高階ABF載板投資台灣再添3家企業：https://www.cna.com.tw/news/afe/202611270204.aspx
-- 2026-11-27 友達華亞廠197億元售予矽品處分利益估104億元：https://www.cna.com.tw/news/afe/202611270157.aspx
-- 2026-11-27 新纖：301台灣稅率仍具優勢估第4季營運維持高檔：https://www.cna.com.tw/news/afe/202611270142.aspx
-- 2026-11-27 台新新光金前3季獲利達642億元 股利發放考量3因素：https://www.cna.com.tw/news/afe/202611270209.aspx
-- 2026-11-27 臺灣人口對策新戰略—家庭支持篇：https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/be12aa24-b1b9-40dc-8432-1f549a23bf02
-- 2026-11-27 早安世界》301台灣稅率估15%級別最低 政院續爭取豁免及232零關稅配額：https://www.cna.com.tw/news/ahel/202611275001.aspx
-- 2026-11-27 台積電德國廠估2027年底投產德勒斯登台灣社群擴大：https://www.cna.com.tw/news/afe/202611270023.aspx
-- 2026-11-27 AI紅利台灣人均GDP加速超車主計總處估明年將破5萬美元：https://www.cna.com.tw/news/afe/202611270206.aspx
-- 2026-11-27 東協財經／2026年11月27日東協快訊：https://www.cna.com.tw/news/afe/202611273001.aspx
+- 2026-12-01 輝達大規模布局以色列AI設施　計劃配置逾20萬顆GPU：https://www.cna.com.tw/news/aopl/202612010004.aspx
+- 2026-11-30 OpenAI echoes Anthropic’s call to pace AI, minus the details：https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/
+- 2026-11-30 印能：半導體封測廠客戶拉貨速度驚人明年沒有淡季：https://www.cna.com.tw/news/afe/202611300181.aspx
+- 2026-11-30 OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.：https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/
+- 2026-11-30 東台跨入金屬積層製造深化半導體航太醫療供應鏈應用：https://www.cna.com.tw/news/afe/202611300136.aspx
+- 2026-11-30 輝達擴大國安出口管制　追蹤高階AI晶片防止非法轉運：https://www.cna.com.tw/news/aopl/202611300311.aspx
+- 2026-11-30 New AI-driven chemistry discovery points the way to ‘alien science’：https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/
+- 2026-11-30 印度上季經濟成長優於預期　通膨風險仍存：https://www.cna.com.tw/news/aopl/202611300304.aspx
+- 2026-11-30 Google backtracks on controversial AI training policy：https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
+- 2026-11-30 【新創園地專欄】2026年創業生態系列 — 臺北篇：https://findit.sme.gov.tw/tw/Res/2756
+- 2026-11-30 5G SA應用來了　電信業迎差異化連網時代：https://www.cna.com.tw/news/afe/202611300286.aspx
+- 2026-11-30 Anthropic delays its next AI model as Amodei calls for laws to slow the frontier：https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/
+- 2026-11-30 佳宸12/1每股千元登錄興櫃 訂單能見度到明年第4季：https://www.cna.com.tw/news/afe/202611300027.aspx
+- 2026-11-30 美擬對新加坡徵20%關稅黃循財駁調查誤導、強調據理力爭：https://www.cna.com.tw/news/aopl/202611300253.aspx
+- 2026-11-30 鼎晉新藥三期解盲達標　明年上半年申請藥證：https://www.cna.com.tw/news/afe/202611300264.aspx
+- 2026-11-30 Apple strikes deals with news publishers to make Siri AI more useful：https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/
+- 2026-11-30 振大環球逆勢受惠301條款馬達加斯加廠免稅優勢提升：https://www.cna.com.tw/news/afe/202611300020.aspx
+- 2026-11-30 This startup uses AI to predict building and bridge collapses from space：https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/
+- 2026-11-30 歐洲化工產能危機擴大德智庫憂波及晶片與國防產業：https://www.cna.com.tw/news/aopl/202611300293.aspx
+- 2026-11-30 Next-gen CPU startup Nuvacore hits $2.2B valuation：https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/
+- 2026-11-30 白宮國家經濟會議主席：若證實最先進晶片流入中國美將收緊管制：https://www.cna.com.tw/news/aopl/202611303001.aspx
+- 2026-11-30 黃仁勳赴國會聽證前夕川普力挺並稱超強晶片將登場：https://www.cna.com.tw/news/aopl/202611300068.aspx
+- 2026-11-30 弘塑估2027年營收成長逾50% 新竹二廠2028年生產：https://www.cna.com.tw/news/afe/202611300155.aspx
+- 2026-11-30 10月製造業景氣燈號續亮黃紅燈AI投資回報疑慮牽動後市：https://www.cna.com.tw/news/afe/202611300059.aspx
+- 2026-11-30 T.CROSS攜手TACTC 打造臺灣新藥研發整合服務鏈：https://www.nstc.gov.tw/folksonomy/detail/ed5e290f-717a-46e6-951e-1e0f1a1ed0c1?l=ch
 
 ## 相關網站
 - 標案王：https://www.bidking.tw/
