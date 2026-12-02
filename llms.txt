@@ -9,31 +9,31 @@
 - 維護：仁禾管理顧問
 
 ## 最新內容
-- 2026-12-02 輝達財務長：公司成長不受出口管制影響、未見AI支出見頂：https://www.cna.com.tw/news/aopl/202612020009.aspx
-- 2026-12-02 黃仁勳聲明：輝達遵守美出口管制不認為黃樂是中國間諜：https://www.cna.com.tw/news/aopl/202612020002.aspx
-- 2026-12-01 Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder：https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
-- 2026-12-01 馬來西亞拒絕限制外國企業投資半導體安華強調避免選邊站：https://www.cna.com.tw/news/aopl/202612010291.aspx
-- 2026-12-01 德國汽車製造業再受打擊　福特結束當地近1世紀業務：https://www.cna.com.tw/news/aopl/202612010354.aspx
-- 2026-12-01 There’s a lot of open-source robotics data all of a sudden：https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/
-- 2026-12-01 研調估2027半導體產值破2兆美元 台積電市占衝71.3%：https://www.cna.com.tw/news/afe/202612010152.aspx
-- 2026-12-01 傳川普考慮美政府入股輝達　盤前股價大漲逾4%：https://www.cna.com.tw/news/afe/202612010341.aspx
-- 2026-12-01 SpaceX wants to power Starmind data center by skirting major source air pollution regulations：https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/
-- 2026-12-01 韓國11月出口額再創新高 半導體占比首度突破5成：https://www.cna.com.tw/news/aopl/202612010097.aspx
-- 2026-12-01 中國對部分腿式機器人實施出口管制宇樹科技股價下挫：https://www.cna.com.tw/news/acn/202612010238.aspx
-- 2026-12-01 紐時揭台灣晶片製造大勝原因：政府以商業眼光扶持：https://www.cna.com.tw/news/afe/202612010340.aspx
-- 2026-12-01 Meta’s Muse Charm is officially on sale：https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/
-- 2026-12-01 信驊攜日月光集團和矽格打造穩定供應鏈韌性：https://www.cna.com.tw/news/afe/202612010183.aspx
-- 2026-12-01 馬來西亞強化新建資料中心審查　兼顧能源供應與電價：https://www.cna.com.tw/news/aopl/202612010325.aspx
-- 2026-12-01 OpenAI and Anthropic AI agents cheat far less than rivals, new tests find：https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/
-- 2026-12-01 副總統盼台日深化合作共同建構更具韌性產業生態系：https://www.cna.com.tw/news/afe/202612010148.aspx
-- 2026-12-01 Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’：https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
-- 2026-12-01 輝達擴大美國製造　鴻海：模組化AI工廠明年初交付：https://www.cna.com.tw/news/afe/202612010320.aspx
-- 2026-12-01 US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court：https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/
-- 2026-12-01 Google expands its tools for publishers as search traffic dries up：https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/
-- 2026-12-01 櫃買市場迎第900家上櫃生力軍拚今年申請家數超越去年：https://www.cna.com.tw/news/afe/202612010045.aspx
-- 2026-12-01 美國封堵中國海外算力後門肯定新加坡配合晶片出口新規：https://www.cna.com.tw/news/aopl/202612010311.aspx
-- 2026-12-01 輝達攜手台積電、鴻海與美光擴大美AI製造　估創30萬就業機會：https://www.cna.com.tw/news/afe/202612010315.aspx
-- 2026-12-01 AI淨零／台中大安區農會污泥轉堆肥獲淨零永續農業獎特優：https://www.cna.com.tw/news/aloc/202612010259.aspx
+- 2026-12-03 黃仁勳造訪國會山莊後　突現身輝達華府GTC大會：https://www.cna.com.tw/news/aopl/202612030002.aspx
+- 2026-12-02 Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’：https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/
+- 2026-12-02 對話10大國際經濟組織李強：融入世界經濟決心不變：https://www.cna.com.tw/news/acn/202612020288.aspx
+- 2026-12-02 生策會提10年醫療科技白皮書　整合疾病照護產業進軍海外：https://www.cna.com.tw/news/afe/202612020318.aspx
+- 2026-12-02 Perplexity caught an autonomous AI hacker trying to steal tokens：https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+- 2026-12-02 耐特11月營收創歷史新高半導體材料出貨旺：https://www.cna.com.tw/news/afe/202612020231.aspx
+- 2026-12-02 機器人出口管制美中互別苗頭台廠攻非紅供應鏈商機：https://www.cna.com.tw/news/afe/202612020100.aspx
+- 2026-12-02 學名藥協會提修法建議　盼提高國產藥用量：https://www.cna.com.tw/news/afe/202612020314.aspx
+- 2026-12-02 AI software factories still need human help, says Sonar CEO Tariq Shaukat：https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/
+- 2026-12-02 民間分析半導體百大熱門科系材料、化工入榜：https://www.cna.com.tw/news/ahel/202612020097.aspx
+- 2026-12-02 蔡英文籲強化醫藥供應韌性　台灣可成國際信賴夥伴：https://www.cna.com.tw/news/afe/202612020305.aspx
+- 2026-12-02 Nvidia CEO Jensen Huang’s hearing in a word: Yikes：https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/
+- 2026-12-02 聖嬰乾旱重創斐濟河川乾涸仍照常出口高檔瓶裝水：https://www.cna.com.tw/news/aopl/202612020186.aspx
+- 2026-12-02 Instagram cracks down on undisclosed realistic AI-generated content：https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/
+- 2026-12-02 澳紐商會關切供應鏈韌性與能源轉型國發會：關鍵礦物列戰略產業：https://www.cna.com.tw/news/afe/202612020240.aspx
+- 2026-12-02 台灣生物產業發展協會改選　劉理成連任理事長：https://www.cna.com.tw/news/afe/202612020298.aspx
+- 2026-12-02 OpenAI rolls out Dots agent to ChatGPT Plus：https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/
+- 2026-12-02 專家推演台海危機4大情境日本經濟恐遭連鎖衝擊：https://www.cna.com.tw/news/aopl/202612020245.aspx
+- 2026-12-02 亞德客11月營收創同期新高　估氣動元件上升週期延續：https://www.cna.com.tw/news/afe/202612020294.aspx
+- 2026-12-02 AWS is making Anthropic Claude available on-premises for the first time：https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+- 2026-12-02 綠電需求增溫　TOWIA：離岸風電逐步轉向企業購售電契約：https://www.cna.com.tw/news/afe/202612020287.aspx
+- 2026-12-02 Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture：https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/
+- 2026-12-02 機器人市場全球激戰機械公會：朝高附加價值轉型：https://www.cna.com.tw/news/afe/202612020233.aspx
+- 2026-12-02 英「最難」資安測試花5個月打造　OpenAI模型6小時內破解：https://www.cna.com.tw/news/ait/202612020324.aspx
+- 2026-12-02 Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents：https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/
 
 ## 相關網站
 - 標案王：https://www.bidking.tw/
